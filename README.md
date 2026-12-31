@@ -20,7 +20,7 @@ Which meteors could have dropped a stone, where would it lie, and did the weathe
 | [`data/watcher_events.csv`](data/watcher_events.csv) | 59 events that triggered the radar watcher |
 | [`data/radar_search_results.csv`](data/radar_search_results.csv) | radar search along the calculated fall paths |
 | [`events/`](events) | detailed result and landing area (GeoJSON, shown as a map on GitHub) per event |
-| [Releases](../../releases) | original radar volume scans (DWD, CHMI) as one archive per event |
+| [Branch `radar-archives`](../../tree/radar-archives) | original radar volume scans (DWD, CHMI) as one archive per event |
 
 All columns are explained in [`data/README.md`](data/README.md).
 

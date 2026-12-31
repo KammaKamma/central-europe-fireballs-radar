@@ -20,7 +20,7 @@ Welche Meteore könnten einen Stein abgeworfen haben, wo läge er, und hat das W
 | [`data/watcher_events.csv`](data/watcher_events.csv) | 59 Auslösungen des Radar-Wächters |
 | [`data/radar_search_results.csv`](data/radar_search_results.csv) | Radarsuche entlang der berechneten Fallbahnen |
 | [`events/`](events) | Einzelergebnis und Fallgebiet je Ereignis (GeoJSON, GitHub zeigt es als Karte) |
-| [Releases](../../releases) | originale Radardaten (DWD, CHMI), ein Archiv je Ereignis |
+| [Branch `radar-archives`](../../tree/radar-archives) | originale Radardaten (DWD, CHMI), ein Archiv je Ereignis |
 
 Alle Spalten sind in [`data/README.md`](data/README.md) erklärt (englisch).
 

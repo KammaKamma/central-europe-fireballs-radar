@@ -26,7 +26,7 @@ Same columns. `fireballs.csv` holds magnitude −4 or brighter, `possible_falls.
 ## `watcher_events.csv`
 
 Every event that triggered the radar watcher. `valid_record = 0`: the source row was garbled (impossible speed, height or brightness), so its values are left empty. `watcher_version` 1 only saved data, version 2 also calculates.
-`trigger_rating` is the automatic rating at the time of the trigger. `radar_archive = 1`: the original scans are in the releases.
+`trigger_rating` is the automatic rating at the time of the trigger. `radar_archive = 1`: the original scans are in the branch `radar-archives`.
 
 ## `radar_search_results.csv`, `radar_echo_candidates.csv`
 

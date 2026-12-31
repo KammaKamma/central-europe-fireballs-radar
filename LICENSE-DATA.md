@@ -1,6 +1,6 @@
 # Data licence
 
-The code in `scripts/` is under the MIT licence (`LICENSE`). Everything in `data/`, `events/`, `figures/` and the radar archives in the releases is under
+The code in `scripts/` is under the MIT licence (`LICENSE`). Everything in `data/`, `events/`, `figures/` and the radar archives in the branch `radar-archives` is under
 [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
 Please credit this repository and the original sources:

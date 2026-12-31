@@ -4,7 +4,7 @@
   python scripts/make_figures.py BORDERS.geojson [RADAR_DIR]
 
 BORDERS.geojson: Natural Earth ne_50m_admin_0_countries.geojson (public domain).
-RADAR_DIR: folder with the unpacked radar archives from the releases; without it the radar figure is skipped.
+RADAR_DIR: folder with the unpacked radar archives from the branch radar-archives; without it the radar figure is skipped.
 """
 import glob
 import json
