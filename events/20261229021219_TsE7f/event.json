@@ -1,0 +1,49 @@
+{
+ "event": "20261229021219_TsE7f",
+ "utc": "2026-12-29T02:12:19Z",
+ "source": "Global Meteor Network",
+ "trajectory": {
+  "lat_begin": 51.096161,
+  "lon_begin": 12.948077,
+  "h_begin_km": 101.5491,
+  "lat_end": 51.26099,
+  "lon_end": 13.392186,
+  "h_end_km": 51.0306,
+  "v_init_kms": 29.48763,
+  "v_mean_kms": 27.45173,
+  "duration_s": 2.31,
+  "peak_abs_mag": -1.85,
+  "h_peak_km": 60.5817,
+  "convergence_deg": 11.39,
+  "n_stations": 2,
+  "tisserand_j": 3.034
+ },
+ "fall_model": {
+  "p_land": {
+   ">=1 g": 0.0,
+   ">=3 g": 0.0,
+   ">=10 g": 0.0,
+   ">=30 g": 0.0,
+   ">=100 g": 0.0,
+   ">=1000 g": 0.0
+  },
+  "entry_mass_g_p10_50_90": [
+   1.03,
+   1.82,
+   6.16
+  ],
+  "largest_piece_g_p10_50_90": [
+   0.0,
+   0.0,
+   0.0657
+  ],
+  "p_fragmentation": 0.42,
+  "fragmentation_height_km_p10_50_90": [
+   56.6,
+   60.8,
+   64.5
+  ],
+  "slope_deg": 54.6,
+  "heading_deg": 59
+ }
+}

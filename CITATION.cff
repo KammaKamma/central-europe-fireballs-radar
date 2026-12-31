@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Fireballs and weather radar over Central Europe"
+message: "If you use this data, please cite it together with the original sources named in LICENSE-DATA.md."
+type: dataset
+authors:
+  - alias: KammaKamma
+    name: KammaKamma
+version: 2026.12.31
+date-released: 2026-12-31
+license: CC-BY-4.0
+keywords: [meteors, fireballs, meteorites, weather radar, dark flight, Global Meteor Network, DWD]

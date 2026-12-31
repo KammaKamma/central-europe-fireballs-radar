@@ -1,0 +1,5 @@
+event,cells_checked,echoes_on_path,echoes_control_mean,score,score_control_max,p_chance,nearest_radar,nearest_beam_km,expected_dbz_10g,expected_dbz_100g,expected_dbz_1000g,verdict
+20261219202758_i29Qo,967,35,18.6,8.2,25.8,0.206,ska,88.0,-13.0,7.0,27.0,nothing conspicuous
+20261227183414_RcBTv,5159,11,98.3,0.6,14.8,0.824,drs,69.0,-11.0,9.0,29.0,nothing conspicuous
+20261228224749_zBvY7,392,0,0.6,0.0,4.4,1.0,pro,101.0,-14.0,6.0,26.0,nothing conspicuous
+20261230045934_fFYht,0,0,0.0,0.0,0.0,1.0,,,,,,beam never crossed the fall path

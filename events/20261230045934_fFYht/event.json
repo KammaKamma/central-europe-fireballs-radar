@@ -1,0 +1,101 @@
+{
+ "event": "20261230045934_fFYht",
+ "utc": "2026-12-30T04:59:34Z",
+ "source": "Global Meteor Network",
+ "trajectory": {
+  "lat_begin": 46.466752,
+  "lon_begin": 9.552728,
+  "h_begin_km": 74.0377,
+  "lat_end": 46.362313,
+  "lon_end": 9.626361,
+  "h_end_km": 51.6833,
+  "v_init_kms": 13.40281,
+  "v_mean_kms": 12.94354,
+  "duration_s": 2.03,
+  "peak_abs_mag": -0.67,
+  "h_peak_km": 61.4761,
+  "convergence_deg": 75.47,
+  "n_stations": 2,
+  "tisserand_j": 5.84824
+ },
+ "fall_model": {
+  "p_land": {
+   ">=1 g": 0.038,
+   ">=3 g": 0.005,
+   ">=10 g": 0.0,
+   ">=30 g": 0.0,
+   ">=100 g": 0.0,
+   ">=1000 g": 0.0
+  },
+  "entry_mass_g_p10_50_90": [
+   2.54,
+   5.95,
+   14.9
+  ],
+  "largest_piece_g_p10_50_90": [
+   0.0,
+   0.165,
+   0.534
+  ],
+  "p_fragmentation": 0.65,
+  "fragmentation_height_km_p10_50_90": [
+   57.0,
+   60.2,
+   63.1
+  ],
+  "slope_deg": 60.0,
+  "heading_deg": 154
+ },
+ "landing_area_if_any_piece_landed": {
+  "50": {
+   "centre": [
+    46.22582,
+    9.92968
+   ],
+   "semi_axes_m": [
+    3371,
+    1523
+   ],
+   "axis_azimuth_deg": 84,
+   "area_km2": 16.1
+  },
+  "80": {
+   "centre": [
+    46.22582,
+    9.92968
+   ],
+   "semi_axes_m": [
+    5137,
+    2321
+   ],
+   "axis_azimuth_deg": 84,
+   "area_km2": 37.4
+  },
+  "95": {
+   "centre": [
+    46.22582,
+    9.92968
+   ],
+   "semi_axes_m": [
+    7008,
+    3166
+   ],
+   "axis_azimuth_deg": 84,
+   "area_km2": 69.7
+  }
+ },
+ "radar_search": {
+  "cells_checked": 0,
+  "echoes_on_path": 0,
+  "echoes_control_mean": 0.0,
+  "score": 0.0,
+  "score_control_max": 0.0,
+  "p_chance": 1.0,
+  "nearest_radar": null,
+  "nearest_beam_km": null,
+  "expected_dbz_10g": null,
+  "expected_dbz_100g": null,
+  "expected_dbz_1000g": null,
+  "verdict": "beam never crossed the fall path"
+ }
+}
