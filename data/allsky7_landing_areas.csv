@@ -1,0 +1,11 @@
+utc,region,pieces,lat_centre,lon_centre,r80_km,area50_km2,p_land_1g,p_land_10g,wind
+2024-11-09 23:09:50,Lower Franconia,1-10 g,49.9,9.552,1.6,2.8,0.99,0.98,sounding 10548 2024-11-10 00 UTC (Univ. Wyoming)
+2024-11-09 23:09:50,Lower Franconia,>=10 g,49.911,9.56,1.6,3.2,0.99,0.98,sounding 10548 2024-11-10 00 UTC (Univ. Wyoming)
+2025-04-21 19:36:04,Lower Franconia,1-10 g,49.707,10.249,1.9,4.8,0.94,0.37,sounding 10548 2025-04-22 00 UTC (Univ. Wyoming)
+2025-04-21 19:36:04,Lower Franconia,>=10 g,49.702,10.236,1.6,3.2,0.94,0.37,sounding 10548 2025-04-22 00 UTC (Univ. Wyoming)
+2026-03-09 02:53:45,Upper Franconia,1-10 g,50.191,11.236,2.6,7.2,0.99,0.57,sounding 10548 2026-03-09 00 UTC (Univ. Wyoming)
+2026-03-09 02:53:45,Upper Franconia,>=10 g,50.199,11.274,2.7,7.5,0.99,0.57,sounding 10548 2026-03-09 00 UTC (Univ. Wyoming)
+2026-03-23 02:48:29,Lower Franconia,1-10 g,49.978,10.497,3.1,7.2,0.99,0.95,sounding 10548 2026-03-23 00 UTC (Univ. Wyoming)
+2026-03-23 02:48:29,Lower Franconia,>=10 g,50.003,10.568,4.4,11.8,0.99,0.95,sounding 10548 2026-03-23 00 UTC (Univ. Wyoming)
+2026-06-26 20:36:20,Upper Bavaria,1-10 g,48.72,10.956,3.4,11.0,0.85,0.35,sounding 10868 2026-06-27 00 UTC (Univ. Wyoming)
+2026-06-26 20:36:20,Upper Bavaria,>=10 g,48.709,11.03,3.5,9.2,0.85,0.35,sounding 10868 2026-06-27 00 UTC (Univ. Wyoming)

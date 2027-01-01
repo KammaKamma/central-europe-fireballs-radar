@@ -2,7 +2,7 @@
 
 ## 2027-01-01
 
-Added 18 deep fireballs recalculated from the AllSky7 archive (2022 to 2026), three of them probable small falls in Franconia. Exact places of 5 events are withheld.
+Added 18 deep fireballs recalculated from the AllSky7 archive (2022 to 2026), three of them probable small falls in Franconia. Landing areas for 5 Bavarian events.
 
 ## 2026-12-31
 

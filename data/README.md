@@ -51,14 +51,27 @@ Deep fireballs seen from at least 3 AllSky7 camera sites, with an own path fitte
 
 | Column | Meaning |
 |---|---|
-| `utc` | start of the first recording used, given to the minute where the location is withheld |
+| `utc` | start of the first recording used |
 | `n_sites`, `fit_rms_deg`, `convergence_deg` | camera sites used, remaining error of the fit, largest intersection angle |
 | `v_init_kms`, `h_begin_km`, `h_end_km`, `slope_deg`, `heading_deg`, `duration_s` | entry speed, heights, angle above the horizon, flight direction (from north over east), longest single recording |
 | `lat_end`, `lon_end` | end of the luminous path, **not the landing point** |
 | `p_land_…` | modelled chance that a piece of at least this mass landed. Capped at 0.99. Only valid within the model |
 | `largest_piece_g_p10`, `_p50`, `_p90` | modelled largest piece if at least 1 g landed (empty if that chance is below 0.10) |
 | `speed_misfit` | how badly the model matches the speeds seen by the cameras. Up to about 5 is good, above 10 the result is doubtful |
-| `location_withheld`, `region` | 1: exact place left out, only the region is given |
+| `region` | given for the 5 events that also have a landing area |
+
+## `allsky7_landing_areas.csv`
+
+Simulated landing areas for 5 of these events, one row per piece size. Model predictions, not finds. Non-commercial use only.
+
+| Column | Meaning |
+|---|---|
+| `pieces` | mass range of the simulated largest pieces |
+| `lat_centre`, `lon_centre` | centre of the simulated landing points |
+| `r80_km` | radius around the centre that holds 80 % of them |
+| `area50_km2` | smallest area that holds 50 % of them |
+| `p_land_1g`, `p_land_10g` | modelled chance that a piece of at least this mass landed at all |
+| `wind` | wind sounding used (station number and time) |
 
 ## `deep_fireballs_europe.csv`, `predicted_fall_areas_europe.csv`
 

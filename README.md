@@ -20,6 +20,7 @@ Which meteors could have dropped a stone, where would it lie, and did the weathe
 | [`data/watcher_events.csv`](data/watcher_events.csv) | 59 events that triggered the radar watcher |
 | [`data/radar_search_results.csv`](data/radar_search_results.csv) | radar search along the calculated fall paths |
 | [`data/allsky7_deep_fireballs.csv`](data/allsky7_deep_fireballs.csv) | 18 deep fireballs over and around Bavaria, recalculated from the AllSky7 archive |
+| [`data/allsky7_landing_areas.csv`](data/allsky7_landing_areas.csv) | calculated landing areas for 5 of them |
 | [`events/`](events) | detailed result and landing area (GeoJSON, shown as a map on GitHub) per event |
 | [Branch `radar-archives`](../../tree/radar-archives) | original radar volume scans (DWD, CHMI) as one archive per event |
 
@@ -48,7 +49,7 @@ Three stand out. They slowed down strongly and ended very low, so small stones p
 | 2026-03-23 02:48 | Lower Franconia | 10 | 36.1 km | 13 to 77 g |
 | 2026-03-09 02:53 | Upper Franconia | 9 | 35.6 km | 4 to 33 g |
 
-**The masses and chances are model values. They have not been calibrated on recovered meteorites for this data source, and no find is known.** Exact places are left out for now (`location_withheld = 1`).
+**The masses and chances are model values. They have not been calibrated on recovered meteorites for this data source, and no find is known.** Calculated landing areas for these three and two weaker cases are in [`data/allsky7_landing_areas.csv`](data/allsky7_landing_areas.csv). If you want to search there, ask the landowner first.
 
 ## Radar results so far
 
@@ -81,7 +82,7 @@ A falling stone is invisible to the eye once it stops glowing, but it can cross 
 - **Coverage is uneven.** The box around Bavaria (46.7 to 51.2° N, 8.1 to 14.6° E) covers 2019 to 2026, the rest of Germany and its neighbours only December 2026.
 - **Radar archives before 23 December 2026** contain DWD's filtered product, which removes most weak echoes. They are useful for weather and clutter, hardly for small stones. Later ones contain the less filtered product.
 - **Duplicates:** the network sometimes publishes two solutions for one meteor. Both are kept.
-- **Held back:** candidates in or near Germany with a chance of 30 % or more are not listed until they have been checked in detail. In the AllSky7 table, 5 such events are listed without their location and 27 more are left out.
+- **Held back:** candidates in or near Germany with a chance of 30 % or more are not listed until they have been checked in detail. Exceptions are the 5 Bavarian AllSky7 events with landing areas. 27 further AllSky7 events are left out.
 
 ## Going out to look?
 
@@ -93,6 +94,6 @@ New watcher events and radar archives are added step by step, see [CHANGELOG](CH
 
 ## Licence and credit
 
-Data: CC BY 4.0, except `data/allsky7_deep_fireballs.csv`, which is for non-commercial use only (CC BY-NC 4.0). Code: MIT. The measurements belong to the Global Meteor Network, the AllSky7 Fireball Network and its camera owners, Deutscher Wetterdienst and the Czech Hydrometeorological Institute, see [LICENSE-DATA](LICENSE-DATA.md). Calculations and texts were made with the help of AI (Claude).
+Data: CC BY 4.0, except the two `data/allsky7_…` tables, which are for non-commercial use only (CC BY-NC 4.0). Code: MIT. The measurements belong to the Global Meteor Network, the AllSky7 Fireball Network and its camera owners, Deutscher Wetterdienst and the Czech Hydrometeorological Institute, see [LICENSE-DATA](LICENSE-DATA.md). Calculations and texts were made with the help of AI (Claude).
 
 No trained machine-learning model was used for the results published here; they come from physical simulation. If that changes, the model will be named here.
