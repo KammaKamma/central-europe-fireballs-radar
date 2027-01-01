@@ -19,6 +19,7 @@ Which meteors could have dropped a stone, where would it lie, and did the weathe
 | [`data/predicted_fall_areas_europe.csv`](data/predicted_fall_areas_europe.csv) | simulated landing areas for 10 of them |
 | [`data/watcher_events.csv`](data/watcher_events.csv) | 59 events that triggered the radar watcher |
 | [`data/radar_search_results.csv`](data/radar_search_results.csv) | radar search along the calculated fall paths |
+| [`data/allsky7_deep_fireballs.csv`](data/allsky7_deep_fireballs.csv) | 18 deep fireballs over and around Bavaria, recalculated from the AllSky7 archive |
 | [`events/`](events) | detailed result and landing area (GeoJSON, shown as a map on GitHub) per event |
 | [Branch `radar-archives`](../../tree/radar-archives) | original radar volume scans (DWD, CHMI) as one archive per event |
 
@@ -34,6 +35,20 @@ All columns are explained in [`data/README.md`](data/README.md).
 | D | below 1 % | 56,991 |
 
 ![End height against speed](figures/height_speed.png)
+
+## Deep fireballs from the AllSky7 archive
+
+The Global Meteor Network often loses bright fireballs several kilometres too early, because they saturate the cameras. So 390,033 events of the public [AllSky7](https://www.allsky7.net/) archive (January 2022 to December 2026) were searched as well, and the deep ones over and around Bavaria were recalculated from the viewing directions of all cameras.
+
+Three stand out. They slowed down strongly and ended very low, so small stones probably reached the ground:
+
+| Time (UTC) | Region | Camera sites | End height | Largest piece (model, 10 to 90 %) |
+|---|---|---|---|---|
+| 2024-11-09 23:09 | Lower Franconia | 4 | 30.6 km | 17 to 109 g |
+| 2026-03-23 02:48 | Lower Franconia | 10 | 36.1 km | 13 to 77 g |
+| 2026-03-09 02:53 | Upper Franconia | 9 | 35.6 km | 4 to 33 g |
+
+**The masses and chances are model values. They have not been calibrated on recovered meteorites for this data source, and no find is known.** Exact places are left out for now (`location_withheld = 1`).
 
 ## Radar results so far
 
@@ -52,7 +67,7 @@ A falling stone is invisible to the eye once it stops glowing, but it can cross 
 
 ## How it works
 
-1. **Trajectories** come from the [Global Meteor Network](https://globalmeteornetwork.org/).
+1. **Trajectories** come from the [Global Meteor Network](https://globalmeteornetwork.org/). For the AllSky7 table one straight path is fitted to the first and last viewing direction of every camera; the remaining error is 0.04 to 0.2°.
 2. **Luminous flight:** many simulated bodies with different mass, material and strength fly the measured path. Those that match the observation count more.
 3. **Dark flight:** the survivors fall through the measured wind (weather model, radiosondes) to the ground.
 4. **Radar:** scans of the German and Czech weather services are saved within about two days and searched along the fall path.
@@ -62,10 +77,11 @@ A falling stone is invisible to the eye once it stops glowing, but it can cross 
 - **The fast model is optimistic.** `p_land_1g` uses mainly the end height. Two events were recalculated with deceleration and brightness: one dropped from 55 to about 33 %, the other from 35 to 2 %. Where available, use `p_land_1g_refined`.
 - **Check against real falls:** when each of 8 recovered falls was left out of the calibration in turn, the model rated all 8 as landed, and the largest piece was within the predicted 10 to 90 % range for 7 of them. Input values for two old falls (Příbram, Lost City) could not be checked against the original papers. For Ribbeck 2024 the predicted centre of the 100 g to 1 kg pieces was about 400 m from the 400 g find.
 - **Large fireballs are missing.** They saturate the cameras. None of the 8 recovered falls from 2020 to 2026 that were checked is in the GMN sample for this region.
+- **AllSky7 limits:** the archive contains viewing directions only since about November 2024. Earlier years could be checked only roughly. The known fall of Koblenz (8 March 2026) shows up as a deep path, but its mass cannot be reproduced from these data. One ordinary meteor that ended at 46 km still got a 42 % chance for a 10 g piece, so treat values below 50 % as weak.
 - **Coverage is uneven.** The box around Bavaria (46.7 to 51.2° N, 8.1 to 14.6° E) covers 2019 to 2026, the rest of Germany and its neighbours only December 2026.
 - **Radar archives before 23 December 2026** contain DWD's filtered product, which removes most weak echoes. They are useful for weather and clutter, hardly for small stones. Later ones contain the less filtered product.
 - **Duplicates:** the network sometimes publishes two solutions for one meteor. Both are kept.
-- **Held back:** candidates in or near Germany with a chance of 30 % or more are not listed until they have been checked in detail.
+- **Held back:** candidates in or near Germany with a chance of 30 % or more are not listed until they have been checked in detail. In the AllSky7 table, 5 such events are listed without their location and 27 more are left out.
 
 ## Going out to look?
 
@@ -77,6 +93,6 @@ New watcher events and radar archives are added step by step, see [CHANGELOG](CH
 
 ## Licence and credit
 
-Data: CC BY 4.0. Code: MIT. The measurements belong to the Global Meteor Network, Deutscher Wetterdienst and the Czech Hydrometeorological Institute, see [LICENSE-DATA](LICENSE-DATA.md). Calculations and texts were made with the help of AI (Claude).
+Data: CC BY 4.0, except `data/allsky7_deep_fireballs.csv`, which is for non-commercial use only (CC BY-NC 4.0). Code: MIT. The measurements belong to the Global Meteor Network, the AllSky7 Fireball Network and its camera owners, Deutscher Wetterdienst and the Czech Hydrometeorological Institute, see [LICENSE-DATA](LICENSE-DATA.md). Calculations and texts were made with the help of AI (Claude).
 
 No trained machine-learning model was used for the results published here; they come from physical simulation. If that changes, the model will be named here.

@@ -45,6 +45,21 @@ The candidate table lists single echoes. **They are not detections of meteorites
 
 Search for a sonic boom at seismic and infrasound stations: expected arrival window and strongest peak, in seconds after the fireball. No clear boom was found.
 
+## `allsky7_deep_fireballs.csv`
+
+Deep fireballs seen from at least 3 AllSky7 camera sites, with an own path fitted to all cameras. Non-commercial use only, see `LICENSE-DATA.md`.
+
+| Column | Meaning |
+|---|---|
+| `utc` | start of the first recording used, given to the minute where the location is withheld |
+| `n_sites`, `fit_rms_deg`, `convergence_deg` | camera sites used, remaining error of the fit, largest intersection angle |
+| `v_init_kms`, `h_begin_km`, `h_end_km`, `slope_deg`, `heading_deg`, `duration_s` | entry speed, heights, angle above the horizon, flight direction (from north over east), longest single recording |
+| `lat_end`, `lon_end` | end of the luminous path, **not the landing point** |
+| `p_land_…` | modelled chance that a piece of at least this mass landed. Capped at 0.99. Only valid within the model |
+| `largest_piece_g_p10`, `_p50`, `_p90` | modelled largest piece if at least 1 g landed (empty if that chance is below 0.10) |
+| `speed_misfit` | how badly the model matches the speeds seen by the cameras. Up to about 5 is good, above 10 the result is doubtful |
+| `location_withheld`, `region` | 1: exact place left out, only the region is given |
+
 ## `deep_fireballs_europe.csv`, `predicted_fall_areas_europe.csv`
 
 Meteors from 2020 to 2026 that ended below 40 km at less than 30 km/s. `pe_value` / `pe_type` is the criterion of Ceplecha & McCrosky (type I: compact stone). `recovered_fall` names a known meteorite fall.

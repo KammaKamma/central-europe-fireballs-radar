@@ -5,7 +5,7 @@ type: dataset
 authors:
   - alias: KammaKamma
     name: KammaKamma
-version: 2026.12.31
-date-released: 2026-12-31
+version: 2027.01.01
+date-released: 2027-01-01
 license: CC-BY-4.0
-keywords: [meteors, fireballs, meteorites, weather radar, dark flight, Global Meteor Network, DWD]
+keywords: [meteors, fireballs, meteorites, weather radar, dark flight, Global Meteor Network, AllSky7, DWD]
